@@ -1,0 +1,140 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fa;
+    color: #263445;
+    line-height: 1.7;
+}
+
+header {
+    background: #142438;
+    padding: 22px 8%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    color: white;
+    font-size: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+}
+
+nav a:hover {
+    color: #d6b56d;
+}
+
+.hero {
+    background: #142438;
+    color: white;
+    padding: 110px 10%;
+    text-align: center;
+}
+
+.hero .intro {
+    color: #d6b56d;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 52px;
+    margin-bottom: 10px;
+}
+
+.hero h2 {
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #d6b56d;
+    color: #142438;
+    padding: 12px 28px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+section:not(.hero) {
+    max-width: 1000px;
+    margin: 35px auto;
+    padding: 45px;
+    background: white;
+    border-radius: 10px;
+}
+
+section h2 {
+    color: #142438;
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+.skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skills-list span {
+    background: #e9edf3;
+    padding: 12px 20px;
+    border-radius: 5px;
+}
+
+.project-card {
+    background: #f5f7fa;
+    padding: 25px;
+    margin-top: 20px;
+    border-left: 4px solid #d6b56d;
+}
+
+footer {
+    background: #142438;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 5px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    section:not(.hero) {
+        margin: 20px;
+        padding: 25px;
+    }
+}
